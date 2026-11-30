@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FareHounder — back soon</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 110'%3E%3Crect x='8' y='22' width='84' height='84' rx='14' fill='%230b6e6e'/%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: flex; flex-direction: column; background: #fff7e8; color: #2a1c05;
+    font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; }
+  header { display: flex; align-items: center; gap: 8px; padding: 16px; font-size: 18px; font-weight: 800; }
+  header svg { width: 32px; height: 36px; }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 24px 16px; gap: 16px; }
+  .hound { width: 176px; height: auto; animation: hop .45s ease-in-out infinite alternate; }
+  .legs, .tail { transform-box: fill-box; animation: legs .3s ease-in-out infinite alternate; }
+  .legs { transform-origin: 50% 0; }
+  .tail { transform-origin: 100% 100%; animation-duration: .2s; }
+  .legs.b { animation-direction: alternate-reverse; }
+  @keyframes hop { to { transform: translateY(-8px); } }
+  @keyframes legs { from { transform: rotate(-16deg); } to { transform: rotate(16deg); } }
+  @media (prefers-reduced-motion: reduce) { .hound, .legs, .tail { animation: none; } }
+  h1 { font-size: clamp(28px, 7vw, 40px); font-weight: 800; letter-spacing: -.02em; }
+  main p { max-width: 28rem; font-size: 17px; line-height: 1.5; }
+  .go { display: inline-block; margin-top: 8px; padding: 14px 32px; border-radius: 12px; background: #0b6e6e;
+    color: #fff; font-weight: 700; text-decoration: none; }
+  .go:hover { background: #0f8585; }
+  a:focus-visible { outline: 2px solid #14a0a0; outline-offset: 2px; }
+  footer { padding: 16px; text-align: center; font-size: 12px; line-height: 1.7; color: #5b4a2a; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <svg aria-hidden="true" viewBox="0 0 100 110">
+    <circle cx="50" cy="12" r="9" fill="none" stroke="#9aa5b1" stroke-width="5"/>
+    <path d="M20 22H80Q92 22 92 34V54Q82 56 82 64T92 74V92Q92 106 78 106H22Q8 106 8 92V74Q18 72 18 64T8 54V34Q8 22 20 22Z" fill="#0b6e6e"/>
+    <path d="M36 46C45 35 61 37 66 50L79 57Q86 66 76 72L64 74C61 84 49 90 41 87C33 84 31 74 33 63Z" fill="#fff"/>
+    <path d="M39 45C26 44 18 62 22 77C26 88 39 87 40 75C41 63 50 51 39 45Z" fill="#ffd98a"/>
+    <circle cx="55" cy="56" r="3.8" fill="#0b6e6e"/>
+    <ellipse cx="79" cy="63" rx="5.5" ry="4.8" fill="#10242b"/>
+  </svg>
+  FareHounder
+</header>
+<main>
+  <svg class="hound" aria-hidden="true" viewBox="0 0 140 100">
+    <path class="tail" d="M20 50Q4 36 9 18" stroke="#c9701c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g stroke="#c9701c" stroke-width="9" stroke-linecap="round">
+      <g class="legs"><path d="M28 70L25 92M70 70L68 92"/></g>
+      <g class="legs b"><path d="M43 72L44 93M80 68L84 91"/></g>
+    </g>
+    <rect x="16" y="42" width="74" height="34" rx="17" fill="#c9701c"/>
+    <path d="M76 34C84 15 106 15 113 33L130 41Q139 51 125 58L110 61Q101 75 86 68Q71 58 76 34Z" fill="#c9701c"/>
+    <path d="M81 28C66 27 59 49 65 65Q74 76 83 63C85 48 97 32 81 28Z" fill="#8a460c"/>
+    <circle cx="102" cy="36" r="3.8" fill="#fff"/>
+    <circle cx="103" cy="36" r="2" fill="#10242b"/>
+    <ellipse cx="131" cy="47" rx="6" ry="5" fill="#10242b"/>
+  </svg>
+  <h1>We’ll be back soon</h1>
+  <p>Our site is temporarily unavailable. You can still search flights with our partner.</p>
+  <a class="go" href="https://flights.farehounder.com/" rel="sponsored nofollow noopener">Search flights</a>
+</main>
+<footer>
+  <p>We may earn a commission. It does not change the price you pay.</p>
+  <p>Help: <a href="mailto:support@farehounder.com">support@farehounder.com</a></p>
+  <p>This page sets no cookies. It is hosted by GitHub, which logs visitors’ IP addresses
+    (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub privacy statement</a>).</p>
+</footer>
+</body>
+</html>
